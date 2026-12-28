@@ -8,3 +8,13 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Database
+*.db
+*.sqlite3
+
+# Claude Code
+.claude/
+
+# Environment
+.env
